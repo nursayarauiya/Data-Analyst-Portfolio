@@ -7,4 +7,6 @@ My academic background has helped me to develop strong analytical and problem-so
 Feel free to explore my projects!
 ## Table of Contents
 - [About](#about)
-- [Table of Contents](#table-of-contents)
+- [Portfolio Projects](#portfolio-projects)
+
+## Portoflio Projects
