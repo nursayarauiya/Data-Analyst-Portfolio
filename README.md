@@ -8,6 +8,7 @@ Feel free to explore my projects!
 ## Table of Contents
 - [About](#about)
 - [Portfolio Projects](#portfolio-projects)
+  - [SQL](#sql)
 
 ## Portoflio Projects
 ## SQL
