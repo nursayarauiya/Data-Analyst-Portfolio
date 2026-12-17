@@ -1,1 +1,10 @@
 # Nursaya Rauiya - Data Analyst Portfolio
+## About
+Hello, I'm Nursaya! I'm a Mathematics undergraduate student at Nazarbayev University, aspiring to become a Data Analyst/Data Scientist. 
+
+My academic background has helped me to develop strong analytical and problem-solving skills. I'm currently building my practical experience in data analysis through personal projects, exploring how data can be used to support business decision making.
+
+Feel free to explore my projects!
+## Table of Contents
+- [About](#about)
+- [Table of Contents](#table-of-contents)
