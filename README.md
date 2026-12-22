@@ -14,5 +14,5 @@ Feel free to explore my projects!
 ## SQL
 | Project Link | Area of Analysis | Project Description |
 | --- | --- | --- |
-| | | |
+|[Online Retail SQL Project](#Online-Retail-SQL-Project) | | |
 | | | |
