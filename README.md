@@ -15,4 +15,4 @@ Feel free to explore my projects!
 | Project Link | Area of Analysis | Project Description |
 | --- | --- | --- |
 |[Online Retail SQL Project](https://github.com/nursayarauiya/Online-Retail-SQL-Project) | Retail Sales & Customer Analytics| Cleaning and analysing a year of online retail transactions (541,909 rows) in PostgreSQL to explore sales trends, top products, customer retention and cancellations.|
-| | | |
+
